@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fuga mollitia ut dolorem. <br/>
+        Fugiat aperiam beatae, natus cum libero animi atque illo a dolores ipsum, <br>
+        <hr><!-- horizontal line -->
+        obcaecati voluptates sit vel ab modi.</p>
+        <a href="https://www.instagram.com" target="_blank"> Redirect to instagram</a><!-- anchor tag used to redirect to another page or website--><br>
+        <a href="./one.html" target="_parent"> Redirect to first page</a>
+        <!-- target="_parent" or target="_self" or target="_top"   these attributes are used to display the content on the same page.-->
+         <!-- Lists-->
+          <!-- UnOrdered list-->
+          <ul>
+            <li> IQOO </li><!-- Default list style is radio-->
+            <li> iphone </li>
+            <li> Asus </li>
+            <li> samsung </li>
+          </ul>
+
+          <ul style="list-style-type:square;">
+            <li>redmi </li>
+            <li>carbon </li>
+            <li>realme </li>
+            <li>Nokia </li>
+          </ul>
+          <ul style="list-style-type:none;"><!-- if we give this attribute then the type of the button is nothing-->
+            <li>redmi </li>
+            <li>carbon </li>
+            <li>realme </li>
+            <li>Nokia </li>
+          </ul>
+          <!-- OrderedList-->
+           <ol start="56"><!-- start attrubute and type attribute in ordered list-->
+            <li>BOAT</li>
+            <li>Marshall</li>
+            <li>Zebronics</li>
+           </ol>
+           <ol type="a" start="27">
+            <li>BOAT</li>
+            <li>Marshall</li>
+            <li>Zebronics</li>
+           </ol>
+           <ol type="A" >
+            <li>BOAT</li>
+            <li>Marshall</li>
+            <li>Zebronics</li>
+           </ol>
+           <ol type="i" >
+            <li>BOAT</li>
+            <li>Marshall</li>
+            <li>Zebronics</li>
+           </ol>
+           <ol type="I" >
+            <li>BOAT</li>
+            <li>Marshall</li>
+            <li>Zebronics</li>
+           </ol>
+           <dl><!--description list-->
+            <dt>Aim</dt><!-- description term means heading-->
+            <dd> Completed last tern list description list </dd><!-- dd means description data-->
+           </dl>
+
+
+
+
+
+           <!--Tables-->
+
+           <table border="2px" cellspacing="0px">
+            <tr>
+                <th>Name</th>
+                <th>Place</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Manoj</td>
+                <td>Nellore</td>
+                <td>21</td>
+            </tr>
+            <tr>
+                <td>Naidu</td>
+                <td>Tirupati</td>
+                <td>20</td>
+            </tr>
+           </table>
+
+
+
+           <!-- Image-->
+             <!--   STRUCTURE OF AN IMAGE TAG 
+                     Image has mainly two types of srcs
+                     Absolute and relative.
+                      In absolute we give url address and in relative we give local image file paths
+                      <img src="url address" alt="image"/>
+                      <img src="path address" alt="image"-->
+            <img src="" alt="" height="" width=""/><!-- src can be taken from the online or we can download the image and give the path to it-->
+  
+
+                      <!--AUDIO TAG-->
+                      <audio controls  muted >
+                        <source src="" type="audio/mp3" />
+                      </audio>
+
+
+                      <!--VIDEO TAG-->
+
+                      <video controls> 
+                        <source src="" type="video/mp4"/>
+                      </video>
+
+
+
+                      <!--iframe tags-->
+
+                      <!-- IFRAME TAGS ARE THE IN BUILT TAGS WHICH WE CAN SEE IN YOUTUBE VIDEOS. CLICK ON ANY UTUBE VIDEO AND THEN CLICK ON EMBEDDED CODE
+                        AND COPY THAT CODE AND SIMLY PASTE IT ON VS CODE.-->
+
+
+
+
+
+
+
+                        <!--FORMS-->
+                        <form>
+                          <label> User name</label><br/>
+                          <input type="text" placeholder="name of the person" name="username"/><br/>
+                          <label>Email id</label><br/>
+                          <input type="email" placeholder="email" email="@gmail.com"/><br/>
+                          <label>Mobile</label><br/>
+                          <input type="number" placeholder="Mobile number" name="number"/><br/>
+                          <label>Date of Birth</label><br/>
+                          <input type="date" placeholder="date of birth" name="DOB"/><br/>
+                          <input type="checkbox"/><br/>
+                          <input type="radio"/><br/>
+                          <input type="file"/><br/> 
+                          <input type="button" value="submit"/><br/>
+                          <textarea>
+
+
+                          </textarea><br/>
+                          <input type="color"/><br/>
+                        
+
+                        </form>
+</body>
+</html>
